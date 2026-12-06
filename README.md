@@ -1,8 +1,8 @@
 # Detecting Scientific Conflicts with Generative AI
 
-Course project for *Engineering with Generative AI* (RPTU, Winter Semester 2026/27). The same repository is used for all three assignments:
+Course project for *Engineering with Generative AI* (RPTU, Winter Semester 2026/27). 
 
-1. **Prompting** (this assignment): give an LLM the abstracts of two papers and ask it to identify and explain their conflict.
+1. Prompting: give an LLM the abstracts of two papers and ask it to identify and explain their conflict.
 2. Retrieval-augmented generation (RAG): retrieve evidence from the full papers.
 3. Agentic AI: use agents to analyse and check the proposed conflict.
 
