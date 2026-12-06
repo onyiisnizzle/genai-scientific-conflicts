@@ -1,0 +1,24 @@
+Below are texts from two scientific papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+
+Identify the scientific conflict between them by working through the evidence step by step before deciding.
+
+Choose conflict_type from exactly one of these categories:
+{{CONFLICT_TYPES}}
+
+First fill in an "analysis" object, then give your final answer. Return a JSON object with exactly these fields:
+- "analysis": an object with these fields:
+  - "claim_a": the main finding of Paper A, in one sentence
+  - "claim_b": the main finding of Paper B, in one sentence
+  - "setup_a": the method, data, population and outcome measure of Paper A, as far as the text states them
+  - "setup_b": the method, data, population and outcome measure of Paper B, as far as the text states them
+  - "key_differences": the differences in setup, definitions or scope that could explain the disagreement
+  - "direct_contradiction": true if the two findings cannot both be true under the same conditions, otherwise false
+- "conflicting_claim": one sentence stating the main claim on which the papers disagree
+- "conflict_type": one of the category names above, written exactly as shown
+- "explanation": two to four sentences explaining the disagreement
+
+=== PAPER A ===
+{{PAPER_A}}
+
+=== PAPER B ===
+{{PAPER_B}}

@@ -1,0 +1,17 @@
+{
+  "pair_id": "chukwudi-pair3",
+  "strategy": "zero_shot",
+  "model": "gemini-3.7-flash",
+  "model_version": "gemini-3.8-flash",
+  "temperature": 0.0,
+  "timestamp": "2026-12-05T20:52:14+00:00",
+  "prediction": {
+    "conflicting_claim": "Public debt-to-GDP ratios exceeding 90 percent cause a sharp and dramatic decline in average real GDP growth.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that exceeding a 90 percent government debt-to-GDP threshold leads to a substantial drop in average GDP growth across advanced economies. Paper B directly attempts to replicate Paper A's findings and discovers that coding errors, selective exclusion of data, and unconventional weighting skewed the original results. When recalculating the data, Paper B finds an average growth rate of 2.2 percent rather than -0.1 percent, failing to reproduce Paper A's conclusion of a dramatic growth collapse."
+  },
+  "valid": true,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "raw_response": "{\n  \"conflicting_claim\": \"Public debt-to-GDP ratios exceeding 90 percent cause a sharp and dramatic decline in average real GDP growth.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A claims that exceeding a 90 percent government debt-to-GDP threshold leads to a substantial drop in average GDP growth across advanced economies. Paper B directly attempts to replicate Paper A's findings and discovers that coding errors, selective exclusion of data, and unconventional weighting skewed the original results. When recalculating the data, Paper B finds an average growth rate of 2.2 percent rather than -0.1 percent, failing to reproduce Paper A's conclusion of a dramatic growth collapse.\"\n}"
+}

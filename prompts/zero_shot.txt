@@ -1,0 +1,17 @@
+Below are texts from two scientific papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+
+Identify the scientific conflict between them.
+
+Choose conflict_type from exactly one of these categories:
+{{CONFLICT_TYPES}}
+
+Return a JSON object with exactly these fields:
+- "conflicting_claim": one sentence stating the main claim on which the papers disagree
+- "conflict_type": one of the category names above, written exactly as shown
+- "explanation": two to four sentences explaining the disagreement
+
+=== PAPER A ===
+{{PAPER_A}}
+
+=== PAPER B ===
+{{PAPER_B}}

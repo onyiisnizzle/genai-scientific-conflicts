@@ -1,0 +1,21 @@
+{
+  "pair_id": "chukwudi-pair3",
+  "domain": "economics",
+  "paper_a": {
+    "title": "Growth in a Time of Debt",
+    "authors": "Carmen M. Reinhart, Kenneth S. Rogoff",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1257/aer.100.2.573"
+  },
+  "paper_b": {
+    "title": "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff",
+    "authors": "Thomas Herndon, Michael Ash, Robert Pollin",
+    "year": 2013,
+    "doi_or_url": "https://doi.org/10.1093/cje/bet075"
+  },
+  "conflicting_claim": "Whether advanced economies with public debt above 90% of GDP experience dramatically lower average real GDP growth",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section III (Figure 2) and Appendix Table 1: across 20 advanced economies (1946-2009), average real GDP growth is -0.1% for debt above 90% of GDP (median 1.6%), compared with 2.8%-4.1% in the lower debt categories.",
+  "evidence_b": "Table 3 and the subsections on the spreadsheet error, excluded years and weighting: a spreadsheet coding error drops five countries (Australia, Austria, Belgium, Canada, Denmark); available early post-war years are excluded for New Zealand, Australia and Canada; and averages are weighted equally by country rather than by country-year, so New Zealand's single year at -7.6% counts as much as the UK's 19 years. Correcting these raises average growth above 90% debt from -0.1% to +2.2%.",
+  "explanation": "Herndon, Ash and Pollin cannot reproduce Reinhart and Rogoff's sharp drop in growth above 90% debt using Reinhart and Rogoff's own working spreadsheet. They show that the reported -0.1% average comes from a spreadsheet coding error, selective exclusion of available data and unconventional country-level weighting, and that the corrected figure of +2.2% is not dramatically different from growth at lower debt levels."
+}

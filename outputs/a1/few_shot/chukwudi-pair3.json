@@ -1,0 +1,17 @@
+{
+  "pair_id": "chukwudi-pair3",
+  "strategy": "few_shot",
+  "model": "gemini-3.7-flash",
+  "model_version": "gemini-3.8-flash",
+  "temperature": 0.0,
+  "timestamp": "2026-12-05T20:54:03+00:00",
+  "prediction": {
+    "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent sharply reduce economic growth.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that public debt above 90 percent of GDP leads to a substantial decline in average GDP growth across advanced economies. Paper B directly replicates Paper A's study and finds that this conclusion relies on coding errors, selective data exclusion, and unconventional weighting. Correcting these errors reveals that average GDP growth remains positive and not dramatically different when debt exceeds 90 percent of GDP."
+  },
+  "valid": true,
+  "validation_errors": [],
+  "validation_warnings": [],
+  "raw_response": "{\n  \"conflicting_claim\": \"Whether public debt-to-GDP ratios exceeding 90 percent sharply reduce economic growth.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A claims that public debt above 90 percent of GDP leads to a substantial decline in average GDP growth across advanced economies. Paper B directly replicates Paper A's study and finds that this conclusion relies on coding errors, selective data exclusion, and unconventional weighting. Correcting these errors reveals that average GDP growth remains positive and not dramatically different when debt exceeds 90 percent of GDP.\"\n}"
+}

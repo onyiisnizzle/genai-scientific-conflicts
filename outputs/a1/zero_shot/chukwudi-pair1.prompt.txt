@@ -1,0 +1,50 @@
+=== SYSTEM ===
+You are an expert research analyst who compares scientific papers. You read carefully, stick to what the provided texts actually say, and distinguish genuine contradictions from disagreements caused by different methods, data, definitions or scope. You always answer with valid JSON only, with no text before or after it.
+
+=== USER ===
+Below are texts from two scientific papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+
+Identify the scientific conflict between them.
+
+Choose conflict_type from exactly one of these categories:
+- contradictory_results: The studies report opposing findings for the same question.
+- methodological_disagreement: Differences in methods, data, or experimental setups lead to different conclusions.
+- replication_failure: A later study cannot reproduce a result reported by an earlier study.
+- definition_scope_mismatch: The apparent conflict may come from different definitions, populations, or conditions.
+- effect_size_disagreement: Both studies find an effect in the same direction but estimate very different magnitudes.
+- outdated_information: A claim from an earlier paper is challenged by more recent evidence.
+
+Return a JSON object with exactly these fields:
+- "conflicting_claim": one sentence stating the main claim on which the papers disagree
+- "conflict_type": one of the category names above, written exactly as shown
+- "explanation": two to four sentences explaining the disagreement
+
+=== PAPER A ===
+Background: Observational evidence suggests that mask wearing mitigates transmission of severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). It is uncertain if this observed association arises through protection of uninfected wearers (protective effect), via reduced transmission from infected mask wearers (source control), or both.
+
+Objective: To assess whether recommending surgical mask use outside the home reduces wearers' risk for SARS-CoV-2 infection in a setting where masks were uncommon and not among recommended public health measures.
+
+Design: Randomized controlled trial (DANMASK-19 [Danish Study to Assess Face Masks for the Protection Against COVID-19 Infection]). (ClinicalTrials.gov: NCT04337541)
+
+Setting: Denmark, April and May 2020.
+
+Participants: Adults spending more than 3 hours per day outside the home without occupational mask use.
+
+Intervention: Encouragement to follow social distancing measures for coronavirus disease 2019, plus either no mask recommendation or a recommendation to wear a mask when outside the home among other persons together with a supply of 50 surgical masks and instructions for proper use.
+
+Measurements: The primary outcome was SARS-CoV-2 infection in the mask wearer at 1 month by antibody testing, polymerase chain reaction (PCR), or hospital diagnosis. The secondary outcome was PCR positivity for other respiratory viruses.
+
+Results: A total of 3030 participants were randomly assigned to the recommendation to wear masks, and 2994 were assigned to control; 4862 completed the study. Infection with SARS-CoV-2 occurred in 42 participants recommended masks (1.8%) and 53 control participants (2.1%). The between-group difference was -0.3 percentage point (95% CI, -1.2 to 0.4 percentage point; P = 0.38) (odds ratio, 0.82 [CI, 0.54 to 1.23]; P = 0.33). Multiple imputation accounting for loss to follow-up yielded similar results. Although the difference observed was not statistically significant, the 95% CIs are compatible with a 46% reduction to a 23% increase in infection.
+
+Limitation: Inconclusive results, missing data, variable adherence, patient-reported findings on home tests, no blinding, and no assessment of whether masks could decrease disease transmission from mask wearers to others.
+
+Conclusion: The recommendation to wear surgical masks to supplement other public health measures did not reduce the SARS-CoV-2 infection rate among wearers by more than 50% in a community with modest infection rates, some degree of social distancing, and uncommon general mask use. The data were compatible with lesser degrees of self-protection.
+
+=== PAPER B ===
+INTRODUCTION: Mask usage remains low across many parts of the world during the COVID-19 pandemic, and strategies to increase mask-wearing remain untested. Our objectives were to identify strategies that can persistently increase mask-wearing and assess the impact of increasing mask-wearing on symptomatic severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infections.
+
+RATIONALE: We conducted a cluster-randomized trial of community-level mask promotion in rural Bangladesh from November 2020 to April 2021 (N = 600 villages, N = 342,183 adults). We cross-randomized mask promotion strategies at the village and household level, including cloth versus surgical masks. All intervention arms received free masks, information on the importance of masking, role modeling by community leaders, and in-person reminders for 8 weeks. The control group did not receive any interventions. Participants and surveillance staff were not informed of treatment assignments, but project materials were clearly visible. Outcomes included symptomatic SARS-CoV-2 seroprevalence (primary) and prevalence of proper mask-wearing, physical distancing, social distancing, and symptoms consistent with COVID-19 illness (secondary). Mask-wearing and distancing were assessed through direct observation at least weekly at mosques, markets, the main entrance roads to villages, and tea stalls. Individuals were coded as physically distanced if they were at least one arm's length from the nearest adult; social distancing was measured using the total number of adults observed in public areas. At 5- and 9-week follow-ups, we surveyed all reachable participants about COVID-19-related symptoms. Blood samples collected at 10- to 12-week follow-ups for symptomatic individuals were analyzed for SARS-CoV-2 immunoglobulin G (IgG) antibodies.
+
+RESULTS: There were 178,322 individuals in the intervention group and 163,861 individuals in the control group. The intervention increased proper mask-wearing from 13.3% in control villages (N = 806,547 observations) to 42.3% in treatment villages (N = 797,715 observations) (adjusted percentage point difference = 0.29; 95% confidence interval = [0.26, 0.31]). This tripling of mask usage was sustained during the intervention period and for 2 weeks after. Physical distancing increased from 24.1% in control villages to 29.2% in treatment villages (adjusted percentage point difference = 0.05 [0.04, 0.06]). We saw no change in social distancing. After 5 months, the impact of the intervention on mask-wearing waned, but mask-wearing remained 10 percentage points higher in the intervention group. Beyond the core intervention of free distribution and promotion at households, mosques, and markets; leader endorsements; and periodic monitoring and reminders, several elements had no additional effect on mask-wearing, including text reminders, public signage commitments, monetary or nonmonetary incentives, and altruistic messaging or verbal commitments. The proportion of individuals with COVID-19-like symptoms was 7.63% (N = 12,784) in the intervention arm and 8.60% (N = 13,287) in the control arm, an estimated 11.6% reduction after controlling for baseline covariates. Blood samples were collected from consenting, symptomatic adults (N = 10,790). Adjusting for baseline covariates, the intervention reduced symptomatic seroprevalence by 9.5% (adjusted prevalence ratio = 0.91 [0.82, 1.00]; control prevalence = 0.76%; treatment prevalence = 0.68%). We find that surgical masks are particularly effective in reducing symptomatic seroprevalence of SARS-CoV-2. In villages randomized to surgical masks (N = 200), the relative reduction was 11.1% overall (adjusted prevalence ratio = 0.89 [0.78, 1.00]). The effect of the intervention is most concentrated among the elderly population; in surgical mask villages, we observe a 35.3% reduction in symptomatic seroprevalence among individuals >=60 years old (adjusted prevalence ratio = 0.65 [0.45, 0.85]). We see larger reductions in symptoms and symptomatic seropositivity in villages that experienced larger increases in mask use. No adverse events were reported.
+
+CONCLUSION: A randomized-trial of community-level mask promotion in rural Bangladesh during the COVID-19 pandemic shows that the intervention increased mask usage and reduced symptomatic SARS-CoV-2 infections, demonstrating that promoting community mask-wearing can improve public health.

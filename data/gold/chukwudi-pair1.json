@@ -1,0 +1,21 @@
+{
+  "pair_id": "chukwudi-pair1",
+  "domain": "public health",
+  "paper_a": {
+    "title": "Effectiveness of Adding a Mask Recommendation to Other Public Health Measures to Prevent SARS-CoV-2 Infection in Danish Mask Wearers: A Randomized Controlled Trial",
+    "authors": "Henning Bundgaard et al.",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.7326/M20-6817"
+  },
+  "paper_b": {
+    "title": "Impact of community masking on COVID-19: A cluster-randomized trial in Bangladesh",
+    "authors": "Jason Abaluck et al.",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.1126/science.abi9069"
+  },
+  "conflicting_claim": "Whether wearing face masks reduces SARS-CoV-2 infection",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Results (Primary Outcome) and Table 2: SARS-CoV-2 infection occurred in 42 participants (1.8%) in the mask recommendation group vs. 53 (2.1%) in the control group (OR 0.82; 95% CI, 0.54 to 1.23; P = 0.33), a difference that was not statistically significant.",
+  "evidence_b": "Results and Table 1: across 600 villages (342,183 adults), community mask promotion increased proper mask-wearing from 13.3% to 42.3% and reduced symptomatic seroprevalence by 9.5% (adjusted prevalence ratio 0.91; 95% CI, 0.82 to 1.00), with a 35.3% reduction among adults aged 60+ in surgical-mask villages.",
+  "explanation": "The two trials answer different questions rather than directly contradicting each other. Bundgaard et al. randomized individuals in Denmark, where community mask use was rare, so they measured only protection for the wearer; Abaluck et al. randomized whole villages in Bangladesh, capturing community-wide source control as well. The outcomes also differ (any SARS-CoV-2 infection vs. symptomatic seroprevalence), and DANMASK-19's wide confidence interval does not rule out a reduction of the size Bangladesh found, so a null result for individuals is not evidence of no effect."
+}

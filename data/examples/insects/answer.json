@@ -1,0 +1,6 @@
+{
+  "pair_id": "example-insects",
+  "conflicting_claim": "How severely insect populations are declining",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "Both papers find terrestrial insects declining, but Paper A reports a far steeper loss than Paper B. The difference is mainly one of scope and measurement: Paper A measures flying-insect biomass in protected areas in one German region, while Paper B pools abundance trends from many taxa and habitats worldwide. Paper B also finds weaker trends in protected areas, which makes Paper A's protected-area result look more extreme in comparison."
+}

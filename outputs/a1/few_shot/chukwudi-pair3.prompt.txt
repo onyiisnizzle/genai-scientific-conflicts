@@ -1,0 +1,45 @@
+=== SYSTEM ===
+You are an expert research analyst who compares scientific papers. You read carefully, stick to what the provided texts actually say, and distinguish genuine contradictions from disagreements caused by different methods, data, definitions or scope. You always answer with valid JSON only, with no text before or after it.
+
+=== USER ===
+Below are texts from two scientific papers, Paper A and Paper B, that address the same research question but reach different conclusions.
+
+Identify the scientific conflict between them.
+
+Choose conflict_type from exactly one of these categories:
+- contradictory_results: The studies report opposing findings for the same question.
+- methodological_disagreement: Differences in methods, data, or experimental setups lead to different conclusions.
+- replication_failure: A later study cannot reproduce a result reported by an earlier study.
+- definition_scope_mismatch: The apparent conflict may come from different definitions, populations, or conditions.
+- effect_size_disagreement: Both studies find an effect in the same direction but estimate very different magnitudes.
+- outdated_information: A claim from an earlier paper is challenged by more recent evidence.
+
+Return a JSON object with exactly these fields:
+- "conflicting_claim": one sentence stating the main claim on which the papers disagree
+- "conflict_type": one of the category names above, written exactly as shown
+- "explanation": two to four sentences explaining the disagreement
+
+Here is a worked example with a different pair of papers.
+
+--- EXAMPLE: PAPER A ---
+Global declines in insects have sparked wide interest among scientists, politicians, and the general public. Loss of insect diversity and abundance is expected to provoke cascading effects on food webs and to jeopardize ecosystem services. Our understanding of the extent and underlying causes of this decline is based on the abundance of single species or taxonomic groups only, rather than changes in insect biomass which is more relevant for ecological functioning. Here, we used a standardized protocol to measure total insect biomass using Malaise traps, deployed over 27 years in 63 nature protection areas in Germany (96 unique location-year combinations) to infer on the status and trend of local entomofauna. Our analysis estimates a seasonal decline of 76%, and mid-summer decline of 82% in flying insect biomass over the 27 years of study. We show that this decline is apparent regardless of habitat type, while changes in weather, land use, and habitat characteristics cannot explain this overall decline. This yet unrecognized loss of insect biomass must be taken into account in evaluating declines in abundance of species depending on insects as a food source, and ecosystem functioning in the European landscape.
+
+--- EXAMPLE: PAPER B ---
+Recent case studies showing substantial declines of insect abundances have raised alarm, but how widespread such patterns are remains unclear. We compiled data from 166 long-term surveys of insect assemblages across 1676 sites to investigate trends in insect abundances over time. Overall, we found considerable variation in trends even among adjacent sites but an average decline of terrestrial insect abundance by ~9% per decade and an increase of freshwater insect abundance by ~11% per decade. Both patterns were largely driven by strong trends in North America and some European regions. We found some associations with potential drivers (e.g., land-use drivers), and trends in protected areas tended to be weaker. Our findings provide a more nuanced view of spatiotemporal patterns of insect abundance trends than previously suggested.
+
+--- EXAMPLE: ANSWER ---
+{
+  "conflicting_claim": "How severely insect populations are declining",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "Both papers find terrestrial insects declining, but Paper A reports a far steeper loss than Paper B. The difference is mainly one of scope and measurement: Paper A measures flying-insect biomass in protected areas in one German region, while Paper B pools abundance trends from many taxa and habitats worldwide. Paper B also finds weaker trends in protected areas, which makes Paper A's protected-area result look more extreme in comparison."
+}
+
+Now do the same for the following pair.
+
+=== PAPER A ===
+We study economic growth and inflation at different levels of government and external debt. Our analysis is based on new data on forty-four countries spanning about two hundred years. The dataset incorporates over 3,700 annual observations covering a wide range of political systems, institutions, exchange rate arrangements, and historic circumstances. Our main findings are: First, the relationship between government debt and real GDP growth is weak for debt/GDP ratios below a threshold of 90 percent of GDP. Above 90 percent, median growth rates fall by one percent, and average growth falls considerably more. We find that the threshold for public debt is similar in advanced and emerging economies. Second, emerging markets face lower thresholds for external debt (public and private)—which is usually denominated in a foreign currency. When external debt reaches 60 percent of GDP, annual growth declines by about two percent; for higher levels, growth rates are roughly cut in half. Third, there is no apparent contemporaneous link between inflation and public debt levels for the advanced countries as a group (some countries, such as the United States, have experienced higher inflation when debt/GDP is high). The story is entirely different for emerging markets, where inflation rises sharply as debt increases.
+
+=== PAPER B ===
+We replicate Reinhart and Rogoff (2010a and 2010b) and find that coding errors, selective exclusion of available data, and unconventional weighting of summary statistics lead to serious errors that inaccurately represent the relationship between public debt and GDP growth among 20 advanced economies in the post-war period. Our finding is that when properly calculated, the average real GDP growth rate for countries carrying a public-debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not -0.1 percent as published in Reinhart and Rogoff. That is, contrary to RR, average GDP growth at public debt/GDP ratios over 90 percent is not dramatically different than when debt/GDP ratios are lower.
+
+We also show how the relationship between public debt and GDP growth varies significantly by time period and country. Overall, the evidence we review contradicts Reinhart and Rogoff's claim to have identified an important stylized fact, that public debt loads greater than 90 percent of GDP consistently reduce GDP growth.

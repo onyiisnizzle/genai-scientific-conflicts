@@ -1,0 +1,21 @@
+{
+  "pair_id": "chukwudi-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Whether learned attention weights in neural NLP models provide meaningful explanations for model predictions",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Table 2 and Figures 2-4: across BiLSTM-based text classification, QA and NLI tasks, attention weights correlate weakly with gradient-based and leave-one-out importance measures. Figures 6-8: randomly permuted and adversarially constructed attention distributions, often very different from the original, yield nearly identical predictions.",
+  "evidence_b": "Sections 3-4 (Tables 2-4, Figures 3 and 5): on some datasets, attention frozen to uniform weights performs as well as learned attention, so those datasets cannot test explanation; variance across random seeds is larger than Jain and Wallace assumed; and adversarial attention trained end-to-end can be found, but transfers poorly to a diagnostic MLP compared with the original attention weights.",
+  "explanation": "The disagreement stems mainly from how counterfactual attention distributions are constructed and evaluated. Jain and Wallace swap attention weights post hoc, independently of the trained model, whereas Wiegreffe and Pinter argue that valid tests must account for the whole model, and show that adversarial distributions trained end-to-end carry less useful information than the original attention. They also argue that the conclusion depends on one's definition of explanation, since attention need not be the only faithful explanation to be a meaningful one."
+}
